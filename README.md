@@ -1,5 +1,16 @@
 # Next.js + Payload CMS Website Template
 
+![Next.js 16 + Payload CMS 3 website template with SEO, Google Tag Manager, GA4 and conversion tracking](docs/assets/social-preview.png)
+
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
+[![Payload CMS 3](https://img.shields.io/badge/Payload_CMS-3.89-0b1220)](https://payloadcms.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ready-4169e1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Use this template](https://img.shields.io/badge/GitHub-Use_this_template-2ea44f?logo=github)](https://github.com/mhkxx2/nextjs-payload-website-template/generate)
+
+**Next.js Payload CMS template** for service-business websites: SEO-ready, Google Tag Manager + GA4 built in, lead conversion tracking (form, WhatsApp, phone) for Google Ads, and a full Payload admin. **Live demo:** [repair.kanzelectronic.com](https://repair.kanzelectronic.com/)
+
 > Built on the official [Payload Website Template](https://github.com/payloadcms/payload/tree/main/templates/website) (Payload `3.89` + Next.js `16`), then production-hardened for real service businesses.
 
 A reusable **Next.js 16 + Payload CMS 3** starter with PostgreSQL, layout builder, **SEO / AEO / GEO**, **Google Tag Manager + GA4**, Cookie Consent Mode v2, Google Reviews, Google Maps, leads, service landings, and portfolio — already proven on live sites.
@@ -142,6 +153,8 @@ Production frontends load a full measurement stack from the root layout:
 | `reviews_view_google_click` / `review_write_click` | Google Reviews CTAs |
 
 Cookie UI: **Cookie Consent** banner + settings button; consent updates align with GTM/GA4 Consent Mode v2. Analytics scripts are intended for **production** (`NODE_ENV=production`).
+
+Step-by-step setup (GTM container, Payload admin tracking settings, Google Ads conversions for form / WhatsApp / phone clicks, deploy and testing): [`.claude/skills/nextjs-payload-gtm-tracking/SKILL.md`](.claude/skills/nextjs-payload-gtm-tracking/SKILL.md).
 
 Configure per brand:
 
@@ -362,5 +375,5 @@ tests/                # Unit, integration, e2e, a11y
 ## Support
 
 - Developer site: [https://mudassar.net/](https://mudassar.net/)
-- Live references: [alruknfurniture.ae](https://alruknfurniture.ae/) · [almustajid.ae](https://almustajid.ae/)
+- Live references: [alruknfurniture.ae](https://alruknfurniture.ae/) · [almustajid.ae](https://almustajid.ae/) · [repair.kanzelectronic.com](https://repair.kanzelectronic.com/) · [homesrenovators.com](https://homesrenovators.com/) · [services.almustajid.ae](https://services.almustajid.ae/)
 - Issues: use this GitHub repository’s Issues tab
