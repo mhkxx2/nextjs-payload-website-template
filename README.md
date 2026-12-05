@@ -10,6 +10,10 @@ A reusable **Next.js 16 + Payload CMS 3** starter with PostgreSQL, layout builde
 | --- | --- |
 | Al Rukn Furniture | [https://alruknfurniture.ae/](https://alruknfurniture.ae/) |
 | Al Mustajid Aluminium & Glasses | [https://almustajid.ae/](https://almustajid.ae/) |
+| Kanz Electronic TV Repair | [https://repair.kanzelectronic.com/](https://repair.kanzelectronic.com/) |
+| Homes Renovators | [https://homesrenovators.com/](https://homesrenovators.com/) |
+| Al Mustajid Services | [https://services.almustajid.ae/](https://services.almustajid.ae/) |
+| Mudassar (developer portfolio) | [https://mudassar.net/](https://mudassar.net/) |
 
 ### Developer
 
@@ -17,7 +21,7 @@ Built and maintained by **[Mudassar](https://mudassar.net/)** — [mudassar.net]
 
 ### Why use this template
 
-- **Battle-tested in production** — Same codebase family powers [alruknfurniture.ae](https://alruknfurniture.ae/) and [almustajid.ae](https://almustajid.ae/), not a demo-only starter.
+- **Battle-tested in production** — Same codebase family powers [alruknfurniture.ae](https://alruknfurniture.ae/), [almustajid.ae](https://almustajid.ae/), [repair.kanzelectronic.com](https://repair.kanzelectronic.com/), [homesrenovators.com](https://homesrenovators.com/) and [services.almustajid.ae](https://services.almustajid.ae/), not a demo-only starter.
 - **Next.js 16 App Router + Payload 3.89** — Admin at `/admin`, frontend App Router, React Server Components, standalone Docker-ready output.
 - **PostgreSQL first** — `@payloadcms/db-postgres` with migrations and production env checks.
 - **Service-business CMS** — Pages, Posts, Projects, Services, Portfolio, FAQs, Testimonials, private Leads, Redirects, Areas, Categories, plus catalogue collections for product-style service lines.
